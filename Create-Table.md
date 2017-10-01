@@ -1,6 +1,6 @@
 ## Create Table
 
-Create Table is easy in TinySQLite
+Create Table is easy withTinySQLite
 
 The first thing you have to do is to create a POCO class which represent your table :
 ```
