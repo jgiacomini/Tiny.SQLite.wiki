@@ -10,13 +10,16 @@ Note : the database can be autocreate by the DbContext if you set autoCreateData
 
 `DbContext dbContext = new DbContext(_pathOfDb, autoCreateDatabaseFile : true);`
 
-`await dbContext.Database.VacuumAsync();`
+## Create In memory Database
+
+`DbContext dbContext = DbContext.InMemory();`
+
 
 ## Get SQLite version of DB
 
 Get the SQLite version of database.
 
-`DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+`DbContext dbContext = new DbContext(_pathOfDb);`
 
 `var version = await dbContext.Database.GetSQLiteVersionAsync();`
 
@@ -24,12 +27,12 @@ Get the SQLite version of database.
 The user_version pragma will to get or set the value of the user-version integer at offset 60 in the database header. The user-version is an integer that is available to applications to use however they want. SQLite makes no use of the user-version itself. 
 
 ### Get the user version
-`DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+`DbContext dbContext = new DbContext(_pathOfDb);`
 
 `var version = await dbContext.Database.GetUserVersionAsync();`
 
 ### Set the user version
-`DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+`DbContext dbContext = new DbContext(_pathOfDb);`
 
 `await dbContext.Database.SetUserVersionAsync(currentUserVersion);`
 
@@ -37,7 +40,7 @@ The user_version pragma will to get or set the value of the user-version integer
 ## VACUUM
 The VACUUM command rebuilds the database file, repacking it into a minimal amount of disk space. 
 
-`DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+`DbContext dbContext = new DbContext(_pathOfDb);`
 
 `await dbContext.Database.VacuumAsync();`
 
@@ -50,12 +53,12 @@ There are advantages and disadvantages to using WAL instead of a rollback journa
 
 ### Enable Write-Ahead Log (WAL)
 
-`DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+`DbContext dbContext = new DbContext(_pathOfDb);`
 
 `await dbContext.Database.EnableWALAsync();`
 
 ### Disable Write-Ahead Log (WAL)
 
-`DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+`DbContext dbContext = new DbContext(_pathOfDb);`
 
 `await dbContext.Database.DisableWALAsync();`
