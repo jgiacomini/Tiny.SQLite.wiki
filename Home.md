@@ -13,6 +13,7 @@ Create dababase file if not exist
 Note : the database can be autocreate by the DbContext if you set autoCreateDatabaseFile to true.
 
 `DbContext dbContext = new DbContext(_pathOfDb, autoCreateDatabaseFile : true);`
+
 `await dbContext.Database.VacuumAsync();`
 
 ## Get SQLite version of DB
@@ -20,6 +21,7 @@ Note : the database can be autocreate by the DbContext if you set autoCreateData
 Get the SQLite version of database.
 
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+
 `var version = await dbContext.Database.GetSQLiteVersionAsync();`
 
 ## User version of database
