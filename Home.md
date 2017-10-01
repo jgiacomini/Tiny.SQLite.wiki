@@ -7,6 +7,7 @@ TinySQLite is a .Net SQLite ORM framework for creating query and create SQLite d
 
 
 Documentations pages : 
+- [Quick start] TODO
 - [DbContext] TODO
 - [Database operations](https://github.com/jgiacomini/TinySQLite/wiki/Database-operations)
 - [Create Table] TODO
