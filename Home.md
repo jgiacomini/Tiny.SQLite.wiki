@@ -7,6 +7,7 @@ Welcome to the TinySQLite wiki!
 Create dababase file if not exist 
  
 `var context = new DbContext(_pathOfDb);`
+
 `context.Database.CreateFile();`
 
 Note : the database can be autocreate by the DbContext if you set autoCreateDatabaseFile to true.
