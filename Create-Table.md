@@ -2,7 +2,7 @@
 
 Create Table is easy withTinySQLite
 
-The first thing you have to do is to create a POCO class which represent your table :
+The first thing you have to do is to create a [POCO](https://en.wikipedia.org/wiki/Plain_old_CLR_object) class which represent your table :
 ```
 public class MyTable
 {
