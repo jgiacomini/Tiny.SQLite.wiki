@@ -38,7 +38,19 @@ public class DoublePrimaryKey
     public int Primary2 { get; set; }
 }
 ```
-## Create an AUTOMINCREMENT column
+## Create an AUTO INCREMENT column
+
+The auto-incremented is only allowed on primary key column.
+**In SQLite allow only one auto-incremented column for each table.**
+```
+public class MyTable
+{
+   [PrimaryKey(AutoIncrement =  true)]
+
+   public int AutoInc { get; set; }
+}
+```
+
 
 
 ## Ignore a proprerty
