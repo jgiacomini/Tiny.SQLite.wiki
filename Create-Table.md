@@ -16,3 +16,26 @@ var context = new DbContext(_pathOfDb);
 var table = context.Table<MyTable>();
 await table.CreateTableAsync();
 ```
+## Create a column with PRIMARY KEY
+
+You have to put the attribute [PrimaryKey] on the column you want to have a PK.
+```
+public class PrimaryTable
+{
+     [PrimaryKey]
+     public int Primary { get; set; }
+}
+```
+
+Multiple primary key is allowed.
+```
+public class DoublePrimaryKey
+{
+    [PrimaryKey]
+    public int Primary1 { get; set; }
+
+    [PrimaryKey]
+    public int Primary2 { get; set; }
+}
+```
+## Create an AUTOMINCREMENT column
