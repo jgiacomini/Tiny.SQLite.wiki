@@ -65,11 +65,12 @@ There are advantages and disadvantages to using WAL instead of a rollback journa
 ```
 DbContext dbContext = new DbContext(_pathOfDb);
 `await dbContext.Database.EnableWALAsync();
-
 ```
 
 ### Disable Write-Ahead Log (WAL)
 
-`DbContext dbContext = new DbContext(_pathOfDb);`
 
-`await dbContext.Database.DisableWALAsync();`
+```
+DbContext dbContext = new DbContext(_pathOfDb);
+await dbContext.Database.DisableWALAsync();
+```
