@@ -1,6 +1,4 @@
-# Database operations
-
-# Create Database
+## Create Database
 
 Create dababase file if not exist 
  
