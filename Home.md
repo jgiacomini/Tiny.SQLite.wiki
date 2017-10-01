@@ -5,10 +5,12 @@ Welcome to the TinySQLite wiki!
 # Create Database
 
 Create dababase file if not exist 
+ 
 `var context = new DbContext(_pathOfDb);`
 `context.Database.CreateFile();`
 
 Note : the database can be autocreate by the DbContext if you set autoCreateDatabaseFile to true.
+
 `DbContext dbContext = new DbContext(_pathOfDb, autoCreateDatabaseFile : true);`
 `await dbContext.Database.VacuumAsync();`
 
@@ -24,10 +26,12 @@ The user_version pragma will to get or set the value of the user-version integer
 
 ### Get the user version
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+
 `var version = await dbContext.Database.GetUserVersionAsync();`
 
 ### Set the user version
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+
 `await dbContext.Database.SetUserVersionAsync(currentUserVersion);`
 
 
@@ -35,6 +39,7 @@ The user_version pragma will to get or set the value of the user-version integer
 The VACUUM command rebuilds the database file, repacking it into a minimal amount of disk space. 
 
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+
 `await dbContext.Database.VacuumAsync();`
 
 ## WAL
@@ -47,9 +52,11 @@ There are advantages and disadvantages to using WAL instead of a rollback journa
 ### Enable Write-Ahead Log (WAL)
 
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+
 `await dbContext.Database.EnableWALAsync();`
 
 ### Disable Write-Ahead Log (WAL)
 
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
+
 `await dbContext.Database.DisableWALAsync();`
