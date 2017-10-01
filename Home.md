@@ -5,8 +5,8 @@ Welcome to the TinySQLite wiki!
 # Create Database
 
 Create dababase file if not exist 
-`var context = new DbContext(_pathOfDb);
-context.Database.CreateFile();`
+`var context = new DbContext(_pathOfDb);`
+`context.Database.CreateFile();`
 
 Note : the database can be autocreate by the DbContext if you set autoCreateDatabaseFile to true.
 `DbContext dbContext = new DbContext(_pathOfDb, autoCreateDatabaseFile : true);`
@@ -52,5 +52,4 @@ There are advantages and disadvantages to using WAL instead of a rollback journa
 ### Disable Write-Ahead Log (WAL)
 
 `DbContext dbContext = new DbContext(_pathOfDb, 0, false);`
-
 `await dbContext.Database.DisableWALAsync();`
