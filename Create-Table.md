@@ -43,5 +43,11 @@ public class DoublePrimaryKey
 
 ## Ignore a proprerty
 If you want to ignore of your POCO class you have to apply the IgnoreAttribute on the property.
-
-IgnoreAttribute
+```
+public class TableWithIngoredColumn
+{
+    [Ignore]
+    public int IgnoredColumn{ get; set; }
+}
+```
+The property without getter or setter are **automaticly** ignored.
