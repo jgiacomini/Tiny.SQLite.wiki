@@ -10,7 +10,8 @@ public class MyTable
     public string MyColumn2 { get; set; }
 }
 ```
-You have just to call CreateTableAsync method.
+And for create table you have just to call CreateTableAsync method :
+
 ```
 var context = new DbContext(_pathOfDb);
 var table = context.Table<MyTable>();
