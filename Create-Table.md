@@ -39,3 +39,9 @@ public class DoublePrimaryKey
 }
 ```
 ## Create an AUTOMINCREMENT column
+
+
+## Ignore a proprerty
+If you want to ignore of your POCO class you have to apply the IgnoreAttribute on the property.
+
+IgnoreAttribute
