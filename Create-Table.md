@@ -41,6 +41,7 @@ public class DoublePrimaryKey
 ## Create an AUTO INCREMENT column
 
 The auto-incremented is only allowed on primary key column.
+
 **In SQLite allow only one auto-incremented column for each table.**
 ```
 public class MyTable
