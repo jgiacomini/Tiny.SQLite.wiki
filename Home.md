@@ -10,7 +10,7 @@ Documentations pages :
 - [Quick start] TODO
 - [DbContext] TODO
 - [Database operations](https://github.com/jgiacomini/TinySQLite/wiki/Database-operations)
-- [Create Table] (https://github.com/jgiacomini/TinySQLite/wiki/Create-Table)
+- [Create Table](https://github.com/jgiacomini/TinySQLite/wiki/Create-Table)
 - [Create Indexes] TODO
 - [Query data] TODO
 
