@@ -48,7 +48,7 @@ The VACUUM command rebuilds the database file, repacking it into a minimal amoun
 
 ```
 DbContext dbContext = new DbContext(_pathOfDb);
-`await dbContext.Database.VacuumAsync();
+await dbContext.Database.VacuumAsync();
 
 ```
 
@@ -64,7 +64,7 @@ There are advantages and disadvantages to using WAL instead of a rollback journa
 
 ```
 DbContext dbContext = new DbContext(_pathOfDb);
-`await dbContext.Database.EnableWALAsync();
+await dbContext.Database.EnableWALAsync();
 ```
 
 ### Disable Write-Ahead Log (WAL)
