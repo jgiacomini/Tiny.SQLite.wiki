@@ -10,12 +10,12 @@ public class MyTable
     public string MyColumn2 { get; set; }
 }
 ```
-And for create table you have just to call CreateTableAsync method :
+And for create table you have just to call CreateAsync method :
 
 ```
 var context = new DbContext(_pathOfDb);
 var table = context.Table<MyTable>();
-await table.CreateTableAsync();
+await table.CreateAsync();
 ```
 ## Create a column with PRIMARY KEY
 
